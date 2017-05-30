@@ -12,4 +12,4 @@ Caso esteja totalmente perdido, pode tentar usar [esta ferramenta](https://www.l
 - [x] [Xubuntu 16.04 LTS](https://xubuntu.org/getxubuntu/)
 - [x] [Ubuntu MATE 16.04 LTS](https://ubuntu-mate.org/download/)
 
-### [Próximo passo: criar um pendrive bootável](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/Formatar-a-m%C3%A1quina)
+### [Próximo passo: formatar a máquina](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/Formatar-a-m%C3%A1quina)
