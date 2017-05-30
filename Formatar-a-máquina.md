@@ -1,7 +1,7 @@
 ### Windows:
 Para criar um pendrive bootável a partir do Windows, basta utilizar um programa bem simples chamado USBWriter, que pode ser baixado através deste [link](https://sourceforge.net/projects/usbwriter/).
 
-> Para utilizar o USBWriter, basta abrí-lo, selecionar a ISO desejada, selecionar o pendrive a ser formatado e clicar em *Create*.
+> Para utilizar o USBWriter, basta abrí-lo, selecionar a ISO desejada, selecionar o pendrive a ser formatado e clicar em *Write*.
 
 ### Linux:
 Para criar um pendrive bootável a partir do Linux, basta digitar os seguintes comandos no terminal:
