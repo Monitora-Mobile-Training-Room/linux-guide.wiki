@@ -25,4 +25,4 @@ As últimas linhas do arquivo ficarão algo parecido com isso:
 
 E pronto! Seu usuário estará configurado como um administrador do sistema que não precisará de senha para cada comando digitado no terminal.
 
-### [Próximo passo: Configurar o Android Studio](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/Configurar-Android-Studio)
+### [Próximo passo: Configurar o Android Studio](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/4\)-Configurar-Android-Studio)
