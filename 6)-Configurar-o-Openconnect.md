@@ -51,4 +51,4 @@ O primeiro parâmetro é o caminho completo do script que foi criado no passo an
 
 > Lembrando que ao copiar ou mover o script para dentro da pasta indicada, podemos renomear o script, removendo sua extensão de arquivo *.sh*. Assim, basta abrir o terminal e digitar `NOME_COMANDO` para executar o scrip e se conectar à VPN.
 
-[Próximo passo: EXTRAS](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7\)-Extras)
+### [Próximo passo: EXTRAS](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7\)-Extras)
