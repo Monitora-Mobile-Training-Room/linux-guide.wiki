@@ -22,4 +22,26 @@ Talvez seja necessário o prefixo `sudo` na frente do comando, caso seu usuário
 
 Caso seu computador ainda não tenha isso habilitado, habilite o Boot Menu na BIOS da sua máquina antes de tentar formatá-lo.
 
-## Agora é só formatar!
+#### Agora é só formatar! 
+
+Se tudo der certo e a máquina for reiniciada sem a necessidade do pendrive bootável, maravilha! 
+
+### [Próximo passo: Configurar usuário](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/Configurar-usu%C3%A1rio)
+
+#### Mas... *Talvez*, um erro do tipo possa surgir ao reiniciar a máquina sem o pendrive bootável...
+
+![Erro](https://github.com/Monitora-Mobile-Training-Room/linux-guide/blob/master/imgs/noBootableDevice.jpg)
+
+Caso isso aconteça, os arquivos de boot do Linux instalado não estão sendo acessados por falta de permissão. E, para configurar a BIOS da máquina para acessar os arquivos de boot do Linux basta acessarmos a BIOS e alterarmos as seguintes configurações:
+
+- Boot Mode: UEFI
+- Secure Boot: Enabled
+
+![step-1](https://github.com/Monitora-Mobile-Training-Room/linux-guide/blob/master/imgs/no-boot-1.png)
+
+Depois, selecione a opção:
+- *Select an UEFI file as trusted for executing* :arrow_right: HDD :arrow_right: EFI :arrow_right: < ubuntu > :arrow_right: shimx64.efi adicione alguma observação na caixa de texto e clique em *Yes*
+
+![step-2](https://github.com/Monitora-Mobile-Training-Room/linux-guide/blob/master/imgs/no-boot-2.png)
+
+> Lembrando que esse guia foi desenvolvido utilizando um **Acer Aspire E 15**, e a BIOS de sua máquina pode ser um pouco diferente.
