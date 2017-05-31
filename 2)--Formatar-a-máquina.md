@@ -26,7 +26,7 @@ Caso seu computador ainda não tenha isso habilitado, habilite o Boot Menu na BI
 
 Se tudo der certo e a máquina for reiniciada sem a necessidade do pendrive bootável, maravilha! 
 
-### [Próximo passo: Configurar usuário](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/Configurar-usu%C3%A1rio)
+### [Próximo passo: Configurar usuário](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/3\)-Configurar-usu%C3%A1rio)
 
 #### Mas... *Talvez*, um erro do tipo possa surgir ao reiniciar a máquina sem o pendrive bootável...
 
@@ -46,4 +46,4 @@ Depois, selecione a opção:
 
 > Lembrando que esse guia foi desenvolvido utilizando um **Acer Aspire E 15**, e a BIOS de sua máquina pode ser um pouco diferente.
 
-### [Próximo passo: Configurar usuário](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/Configurar-usu%C3%A1rio)
+### [Próximo passo: Configurar usuário](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/3\)-Configurar-usu%C3%A1rio)
