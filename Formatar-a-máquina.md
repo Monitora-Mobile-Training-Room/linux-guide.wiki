@@ -45,3 +45,5 @@ Depois, selecione a opção:
 ![step-2](https://github.com/Monitora-Mobile-Training-Room/linux-guide/blob/master/imgs/no-boot-2.png)
 
 > Lembrando que esse guia foi desenvolvido utilizando um **Acer Aspire E 15**, e a BIOS de sua máquina pode ser um pouco diferente.
+
+### [Próximo passo: Configurar usuário](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/Configurar-usu%C3%A1rio)
