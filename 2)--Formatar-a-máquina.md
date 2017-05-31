@@ -40,7 +40,7 @@ Caso isso aconteça, os arquivos de boot do Linux instalado não estão sendo ac
 ![step-1](https://github.com/Monitora-Mobile-Training-Room/linux-guide/blob/master/imgs/no-boot-1.png)
 
 Depois, selecione a opção:
-- *Select an UEFI file as trusted for executing* :arrow_right: HDD :arrow_right: EFI :arrow_right: < ubuntu > :arrow_right: shimx64.efi adicione alguma observação na caixa de texto e clique em *Yes*
+- *Select an UEFI file as trusted for executing* → HDD → EFI → < ubuntu > → shimx64.efi adicione alguma observação na caixa de texto e clique em *Yes*
 
 ![step-2](https://github.com/Monitora-Mobile-Training-Room/linux-guide/blob/master/imgs/no-boot-2.png)
 
