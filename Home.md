@@ -13,7 +13,7 @@ O guia foi desenvolvido utilizando distribuições Debian, porém, com alguns aj
 [5) Configurar Git](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/5\)-Configurar-Git)<br/>
 [6) Configurar OpenConnect](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/6\)-Configurar-Openconnect)<br/>
 [7) Extras](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7\)-Extras)<br/>
-    [- Adicionar programas à inicialização do sistema](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.1\)-Adicionar-programas-%C3%A0-inicializa%C3%A7%C3%A3o-do-sistema)<br/>
-    [- Remover barra lateral do Ubuntu](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.2\)-Remover-barra-lateral-do-Ubuntu)<br/>
-    [- Albert Launcher](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.3\)-Albert-Launcher)
+&nbsp;&nbsp;&nbsp;&nbsp;[- Adicionar programas à inicialização do sistema](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.1\)-Adicionar-programas-%C3%A0-inicializa%C3%A7%C3%A3o-do-sistema)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[- Remover barra lateral do Ubuntu](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.2\)-Remover-barra-lateral-do-Ubuntu)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[- Albert Launcher](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.3\)-Albert-Launcher)
 
