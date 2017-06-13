@@ -10,4 +10,4 @@ Para instalarmos o Android Studio, podemos baixá-lo através [deste link](https
 
 E basicamente é isso, o Android Studio está instalado e pronto para ser usado.
 
-### [Próximo passo: Configurar o Git](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/5\)-Configurar-o-Git)
+### [Próximo passo: Configurar Git](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/5\)-Configurar-o-Git)
