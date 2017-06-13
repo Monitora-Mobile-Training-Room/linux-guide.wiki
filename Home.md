@@ -11,7 +11,7 @@ O guia foi desenvolvido utilizando distribuições Debian, porém, com alguns aj
 [3) Configurar usuário](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/3\)-Configurar-usu%C3%A1rio)<br/>
 [4) Configurar Android Studio](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/4\)-Configurar-Android-Studio)<br/>
 [5) Configurar Git](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/5\)-Configurar-Git)<br/>
-[6) Configurar OpenConnect](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/6\)-Configurar-Openconnect)
+[6) Configurar OpenConnect](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/6\)-Configurar-Openconnect)<br/>
 [7) Extras](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7\)-Extras)
 
 
