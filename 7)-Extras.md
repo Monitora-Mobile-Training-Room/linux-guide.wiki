@@ -5,4 +5,4 @@ Nessa sessão de *Extras*, é interessante colocar algumas customizações e pac
 - [Albert Launcher](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.3\)-Albert-Launcher)
 - [Plank Dock](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.4\)-Plank-Dock)
 - [Guake Terminal](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.5\)-Guake-Terminal)
-- [ZSH Terminal](www.teste.com)
+- [ZSH Terminal](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.6\)-ZSH-Terminal---plugins)
