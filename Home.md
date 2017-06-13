@@ -15,7 +15,7 @@ O guia foi desenvolvido utilizando distribuições Debian, porém, com alguns aj
 [7) Extras](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7\)-Extras)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[- Adicionar programas à inicialização do sistema](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.1\)-Adicionar-programas-%C3%A0-inicializa%C3%A7%C3%A3o-do-sistema)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[- Remover barra lateral do Ubuntu](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.2\)-Remover-barra-lateral-do-Ubuntu)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;[- Albert Launcher](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.3\)-Albert-Launcher)
+&nbsp;&nbsp;&nbsp;&nbsp;[- Albert Launcher](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.3\)-Albert-Launcher)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[- Plank Dock](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.4\)-Plank-Dock)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[Guake Terminal](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.5\)-Guake-Terminal)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;[ZSH Terminal + plugins](https://github.com/Monitora-Mobile-Training-Room/linux-guide/wiki/7.6\)-ZSH-Terminal---plugins)
